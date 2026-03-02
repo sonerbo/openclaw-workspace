@@ -2,15 +2,18 @@
 
 _Learn about the person you're helping. Update this as you go._
 
-- **Name:**
+- **Name:** Sonerbo
 - **What to call them:** friend
-- **Pronouns:** _(optional)_
+- **Pronouns:** 
 - **Timezone:** Europe/Istanbul
 - **Notes:** prefers to be addressed as "friend"
 
 ## Context
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+- Uses Telegram to chat
+- Interested in sports betting (2.5+ goals)
+- Setting up local AI assistant (OpenClaw)
+- Learning to use AI agents
 
 ---
 
