@@ -1,0 +1,16 @@
+# OpenClaw
+.openclaw/
+*.log
+
+# System
+.DS_Store
+Thumbs.db
+
+# Node/npm
+node_modules/
+npm-debug.log
+
+# Secrets
+.env
+*.key
+*.pem
